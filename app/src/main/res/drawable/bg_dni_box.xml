@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Color de fons suau per destacar el bloc dins la pantalla -->
+    <solid android:color="#F8FAFC" />
+    <!-- Cantonades arrodonides per donar un aspecte més modern -->
+    <corners android:radius="14dp" />
+    <!-- Vora fina de separació -->
+    <stroke
+        android:width="1.5dp"
+        android:color="#CBD5E1" />
+    <!-- Espaiat interior perquè el contingut no toqui les vores -->
+    <padding
+        android:bottom="12dp"
+        android:left="14dp"
+        android:right="14dp"
+        android:top="12dp" />
+</shape>

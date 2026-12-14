@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <com.campalans.a06.NoZeroEndEditText
+        android:id="@+id/etNoZero"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Escriu un número (no pot acabar en 0)"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.campalans.a06.DniValidatorView
+        android:id="@+id/dniValidator"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:dniHint="Introdueix el DNI (8 números + lletra)"
+        app:dniTextError="Format incorrecte: calen 8 números i 1 lletra"
+        app:dniErrorColor="#DC2626"
+        app:dniSuccessColor="#16A34A"
+        app:layout_constraintTop_toBottomOf="@id/etNoZero"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

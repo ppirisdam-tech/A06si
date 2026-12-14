@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Definim els atributs que podrem configurar des de l'XML -->
+    <declare-styleable name="DniValidator">
+        <attr name="dniErrorColor" format="color" />
+        <attr name="dniSuccessColor" format="color" />
+        <attr name="dniTextError" format="string" />
+        <attr name="dniHint" format="string" />
+    </declare-styleable>
+</resources>
